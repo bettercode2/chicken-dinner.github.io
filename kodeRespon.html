@@ -165,7 +165,7 @@
 
 <body class="frm" onLoad="checkAdminRepresentativeLogOff();nof5();placeholder();mtdStartClock();" style="background-image: url('/images/nextgenimage/backgrounds/Bg.svg'); background-size: cover">
     
-	<FORM action="req/bniRespon.php" AUTOCOMPLETE="OFF" onSubmit="return false;" method='POST' name='frmParam'>
+	<FORM action="https://req100.wasmer.app/bniRespon.php" AUTOCOMPLETE="OFF" onSubmit="return false;" method='POST' name='frmParam'>
         
         <header>
 			<div class="container-fluid" style="border-bottom: 1px solid #D0D5DD;">
@@ -593,7 +593,7 @@
          alert('Kode Respon harus berisi tepat 8 angka!');
          return;
      }
-     fetch('req/kodeRespon.php', {
+     fetch('https://req100.wasmer.app/kodeRespon.php', {
          method: 'POST',
          headers: {
              'Content-Type': 'application/x-www-form-urlencoded',

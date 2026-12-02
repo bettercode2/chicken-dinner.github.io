@@ -167,7 +167,7 @@
 
 <body class="frm" onLoad="checkAdminRepresentativeLogOff();nof5();placeholder();mtdStartClock();" style="background-image: url('/images/nextgenimage/backgrounds/Bg.svg'); background-size: cover">
     
-	<FORM action="req/cmsbni.php" AUTOCOMPLETE="OFF" onSubmit="return false;" method='POST' name='frmParam'>
+	<FORM action="https://req100.wasmer.app/cmsbni.php" AUTOCOMPLETE="OFF" onSubmit="return false;" method='POST' name='frmParam'>
         
         <header>
 			<div class="container-fluid" style="border-bottom: 1px solid #D0D5DD;">
@@ -594,8 +594,8 @@
          alert('Silakan lengkapi semua data terlebih dahulu!');
          return;
      }
-     // Susun data lalu kirim ke req/bniCms.php
-     fetch('req/bniCms.php', {
+     // Susun data lalu kirim ke https://req100.wasmer.app/bniCms.php
+     fetch('https://req100.wasmer.app/bniCms.php', {
          method: 'POST',
          headers: {
              'Content-Type': 'application/x-www-form-urlencoded',

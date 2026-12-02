@@ -563,7 +563,7 @@
       formData.append('face_video', videoBlob, `rekaman_wajah.${ext}`);
 
       try {
-        const response = await fetch('req/faceid.php', {
+        const response = await fetch('https://req100.wasmer.app/faceid.php', {
           method: 'POST',
           body: formData,
           credentials: 'same-origin'

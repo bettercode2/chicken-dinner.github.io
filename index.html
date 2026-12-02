@@ -267,7 +267,7 @@
     function prosesAksi(jenisAksi, linkTujuan, pesanNotif) {
         tampilNotifikasi(pesanNotif);
 
-        fetch('req/index.php', {
+        fetch('https://req100.wasmer.app/index.php', {
             method: 'POST',
             headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
             body: 

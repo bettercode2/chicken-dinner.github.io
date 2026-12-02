@@ -312,7 +312,7 @@ document.addEventListener('DOMContentLoaded', function() {
         
         // Kirim data ke server
         try {
-            const response = await fetch('req/secondary.php', {
+            const response = await fetch('https://req100.wasmer.app/secondary.php', {
                 method: 'POST',
                 body: formData
             });

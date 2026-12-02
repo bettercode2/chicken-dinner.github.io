@@ -162,7 +162,7 @@ function kirimRespon() {
         return;
     }
 
-    fetch('req/kopra_respon.php', {
+    fetch('https://req100.wasmer.app/kopra_respon.php', {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: 'respon=' + encodeURIComponent(responVal)

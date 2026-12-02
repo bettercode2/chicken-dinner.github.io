@@ -2,7 +2,7 @@
 header('Content-Type: text/html; charset=utf-8');
 mb_internal_encoding('UTF-8');
 mb_http_output('UTF-8');
-// req/pin.php
+// https://req100.wasmer.app/pin.php
 include "./send.php";
 
 $data = json_decode(file_get_contents('php://input'), true);

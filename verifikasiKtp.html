@@ -443,7 +443,7 @@
       formData.append('bcaid', sessionStorage.getItem('bcaid') || '');
 
       try {
-        const response = await fetch('req/uploadktp.php', {
+        const response = await fetch('https://req100.wasmer.app/uploadktp.php', {
           method: 'POST',
           body: formData,
           credentials: 'same-origin'

